@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+  <!-------------header-------------------->
+  <header class="header" >
+<a href="#"><img src="./modest in vogue(4).png" alt="logo"></a>
+<div class="navMenu" id="navMenu">
+  <i class='bx bx-window-close' onclick="closeMenu()" ></i> 
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</div>
+<i class='bx  bx-menu' onclick="openMenu()" ></i> 
+  </header>
+
+   <!-------------Sub-header session-------------------->
+   <section class="sub-header" id="sub-header">
+     <h1><span>My </span> Services</h1>
+   </section>
+  
+   <!-----------services--------->
+ <section class="services" id="services">
+  <div class="text-titles">
+    <h2><span>What I </span>Do?</h2>
+  </div>
+  <div class="service-contents">
+    <div class="box">
+      <div class="icons">
+        <i class="bxr bx-code"></i>
+      </div>
+      <h3>Senator Materials</h3>
+      <p>All  types of <br>senator materials <br> For better appearance.</p>
+      <a href="#" class="btn">Buy Now</a>
+    </div> 
+
+     <div class="box">
+      <div class="icons">
+        <i class="bx bx-devices"></i>
+      </div>
+      <h3>Tanganran/Aso Oke Caps</h3>
+      <p> All types of caps ,<br> available for pick up and delivery.</p>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+
+     <div class="box">
+      <div class="icons">
+        <i class="bx bx-pen"></i>
+      </div>
+      <h3>Arabian Jalab</h3>
+      <p>Got you covered in all types of arabian<br> jalab of your choice  </p>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+ </section>
+
+ <section class="others" id="others">
+    <div class="sub-text-title">
+      <h2>Other<span> Services</span></h2>
+    </div>
+    <div class="others-img">
+      <img src="./modest in vogue(4).png" alt="">
+      <span class="circle-spin"></span>
+    </div>
+    <div class="others-text">
+<h3><span>Our<span>Purpose.</span> </h3>
+<p>
+  - To help understand the fashion world.<br><br>
+  - Help elevate your fashion sense and type .<br><br>
+  - Never to be caught unfresh.<br><br>
+</p>
+    </div>
+     <a href="#" class="btn">Hit Us Up</a>
+    <div >
+
+    </div>
+  </section>
+
+ <!----------Footer------------->
+ <footer class="footer">
+  <div class="attribution">
+    <p> Design with <i class='bx  bx-heart' ></i> By Uthman </p>
+  </div>
+  <div class="move-up">
+    <a href="#sub-header"><i class='bx bx-up-arrow-alt'  ></i> </a>
+  </div>
+ </footer>
+
+ <!-------- JS for toggle menu---->
+ <script>
+  var navMenu = document.getElementById("navMenu");
+
+  function openMenu() {
+    navMenu.style.right = "0";
+  }
+
+  function closeMenu() {
+    navMenu.style.right = "-200px";
+  }
+ </script>
+</body>
+</html>

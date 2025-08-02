@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+  <!-------------header-------------------->
+  <header class="header" >
+<a href="#"><img src="./modest in vogue(4).png" alt="logo"></a>
+<div class="navMenu" id="navMenu">
+  <i class='bx bx-window-close' onclick="closeMenu()" ></i> 
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</div>
+<i class='bx  bx-menu' onclick="openMenu()" ></i> 
+  </header>
+
+   <!-------------Sub-header session-------------------->
+   <section class="sub-header" id="sub-header">
+    <h1>About <span> Us</span></h1>
+   </section>
+  
+  <!--------about session--------->
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="./modest in vogue(4).png" alt="">
+    </div>
+    <div class="about-text">
+      <h2>About <span> Us</span></h2>
+      <h4><span>This is </span>ModesttirazHub</h4>
+      <p>Fashion is a dynamic and ever-evolving industry that encompassesEmpowering busy professionals to prioritize their fashion life.<br>
+      We can help you build your fashion world.</p>
+    <a href="#" class="btn">Let's Talk</a>
+    </div>
+  </section>
+
+  <section class="others" id="others">
+    <div class="sub-text-title">
+      <h2>Why <span> Me?</span></h2>
+    </div>
+    <div class="others-img">
+      <img src="./modest in vogue(4).png" alt="">
+      <span class="circle-spin"></span>
+    </div>
+    <div class="others-text">
+<h3><span>As a </span> fashionista</h3>
+<p>
+  - Fashion is a dynamic and ever-evolving industry.<br><br>
+  - Fashion will definately make you worthy.<br><br>
+  - Fashion encompasses empowering busy professionals<br>
+    to prioritize their fashion life.<br><br>
+</p>
+    </div>
+     <a href="#" class="btn">Ring Me</a>
+    <div >
+
+    </div>
+  </section>
+
+ <!----------Footer------------->
+ <footer class="footer">
+  <div class="attribution">
+    <p> Design with <i class='bx  bx-heart' ></i> By Uthman </p>
+  </div>
+  <div class="move-up">
+    <a href="#sub-header"><i class='bx bx-up-arrow-alt'  ></i> </a>
+  </div>
+ </footer>
+
+ <!-------- JS for toggle menu---->
+ <script>
+  var navMenu = document.getElementById("navMenu");
+
+  function openMenu() {
+    navMenu.style.right = "0";
+  }
+
+  function closeMenu() {
+    navMenu.style.right = "-200px";
+  }
+ </script>
+</body>
+</html>
